@@ -38,19 +38,15 @@ streamlit run app.py
 
 ## Vista de la aplicación
 
-### Página principal
-
 ![Home](images/home.png)
-
-### Carga del dataset
 
 ![Carga Dataset](images/carga_dataset.png)
 
-### Visualización de gráficos
+![Graficos](images/graficos.png)
 
-![Gráficos](images/graficos.png)
 ## Autor
 
 Denis Renzo Caparachin Condor
+
 
 Especialización Python for Analytics
